@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Higness Studio | Testimonial</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body >
+
+<header>
+  <div class="header-overlay"></div>
+  <div class="logo" onclick="location.reload()">
+    <a href="index.html" style="text-decoration: none; color: black;">
+      <img src="assets/logo2.png" alt="Site Logo">
+    </a>
+  </div>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+  <nav id="mainNav">
+    <div class="dropdown"><a href="#">ABOUT</a>
+      <div class="dropdown-content">
+        <a href="about.html">Our Story</a>
+        <a href="team.html">Team</a>
+        <a href="test.html">Testimonial</a>
+      </div>
+    </div>
+    <div class="links"><a href="gallery.html">GALLERY</a></div>
+    <div class="dropdown"><a href="#">INFO</a>
+      <div class="dropdown-content">
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="dropdown"><a href="#">FILMS</a>
+      <div class="dropdown-content">
+        <a href="#">Short Films</a>
+        <a href="#">Documentaries</a>
+      </div>
+    </div>
+    <div class="dropdown"><a href="#">LEARN</a>
+      <div class="dropdown-content">
+        <a href="#">Workshops</a>
+        <a href="#">Tutorials</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+
+
+  <section class="hero-banner">
+    <h1>Our Happy Couples</h1>
+  </section>
+
+  <section class="testimonial-block">
+    <div class="testimonial-content">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas velit fugit magni quod eaque, nisi eos beatae corporis unde blanditiis necessitatibus amet ducimus repellat tempora assumenda, nulla optio. Voluptates, id. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Excepturi, corporis.</p>
+      <h3>Suffan Marwaha</h3>
+    </div>
+    <div class="testimonial-photo" style="background-image: url('assets/DSC00460.JPG');"></div>
+  </section>
+
+  <section class="testimonial-block reverse-layout">
+    <div class="testimonial-content">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas velit fugit magni quod eaque, nisi eos beatae corporis unde blanditiis necessitatibus amet ducimus repellat tempora assumenda, nulla optio. Voluptates, id. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Excepturi, corporis.</p>
+      <h3>Ananya & Rohit</h3>
+    </div>
+    <div class="testimonial-photo" style="background-image: url('assets/DSC08793.JPG');"></div>
+  </section>
+
+  <section class="testimonial-block">
+    <div class="testimonial-content">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas velit fugit magni quod eaque, nisi eos beatae corporis unde blanditiis necessitatibus amet ducimus repellat tempora assumenda, nulla optio. Voluptates, id. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Excepturi, corporis.</p>
+      <h3>Sneha & Aditya</h3>
+    </div>
+    <div class="testimonial-photo" style="background-image: url('assets/FHD06654.JPG');"></div>
+  </section>
+
+
+
+
+
+
+
+
+<!-- Footer -->
+<section class="footer-contact">
+  <hr />
+  <div class="footer-content">
+    <div class="footer-title">
+      <a href="contact.html"><h1>GET IN TOUCH <span>&rarr;</span></h1></a>
+    </div>
+    <div class="footer-social">
+      <h3>Discover, Share, Connect</h3>
+      <div class="social-links">
+        <a href="https://www.instagram.com/highnessweddings?igsh=bWJmNTR3czZjZDkw"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:highnessguruvayur@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://m.facebook.com/HignessStudio/"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </div>
+    <div class="footer-address">
+      <p>Highness Studio, Maharaja Building,<br>South nada, Guruvayur, Thrissur,<br>Kerala 680101</p>
+      <p><a href="mailto:contact@highness.com">highnessguruvayor@gmail.com</a></p>
+    </div>
+  </div>
+  <div class="reserved">All Rights Reserved &copy; 2025 Highness</div>
+</section>
+
+<a href="https://wa.me/919188253610?text=Hello%20I%27m%20interested%20in%20your%20services.%20Please%20provide%20more%20details." target="_blank" class="whatsapp-float" title="Chat with us on WhatsApp">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Icon" />
+</a>
+
+<div class="custom-cursor" id="customCursor"></div>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('mainNav');
+
+  menuToggle.addEventListener('click', () => {
+    nav.classList.toggle('active');
+    menuToggle.textContent = nav.classList.contains('active') ? '✖' : '☰';
+  });
+
+  document.querySelectorAll('.dropdown > a').forEach(link => {
+    link.addEventListener('click', e => {
+      if (window.innerWidth <= 768) {
+        e.preventDefault();
+        link.parentElement.classList.toggle('active');
+      }
+    });
+  });
+
+  const cursor = document.getElementById('customCursor');
+  document.addEventListener('mousemove', e => {
+    cursor.style.left = e.clientX + 'px';
+    cursor.style.top = e.clientY + 'px';
+  });
+
+  document.querySelectorAll('a, img, button, .down-arrow').forEach(el => {
+    el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+    el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+  });
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.testimonial-block').forEach(block => {
+    observer.observe(block);
+  });
+  document.addEventListener("DOMContentLoaded", () => {
+  const faders = document.querySelectorAll('.fade-in');
+
+  const appearOptions = {
+    threshold: 0.2
+  };
+
+  const appearOnScroll = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+
+  faders.forEach(fader => appearOnScroll.observe(fader));
+});
+
+</script>
+
+
+
+  <script>
+    const testimonialObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          testimonialObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.testimonial-block').forEach(section => {
+      testimonialObserver.observe(section);
+    });
+  </script>
+
+
+</body>
+</html>

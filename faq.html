@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Higness Studio | Faq</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body >
+
+<header>
+  <div class="logo" onclick="location.reload()">
+  <a href="index.html" style="text-decoration: none;color: black;">
+   <img src="assets/logo2.png" alt="Site Logo">
+   <!-- LOGO -->
+   </a>
+</div>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+  <nav id="mainNav">
+    <div class="dropdown"><a href="#">ABOUT</a>
+      <div class="dropdown-content">
+        <a href="about.html">Our Story</a>
+        <a href="#">Team</a>
+        <a href="#">Careers</a>
+      </div>
+    </div>
+    <div class="dropdown"><a href="#">GALLERY</a>
+      <div class="dropdown-content">
+        <a href="#">Weddings</a>
+        <a href="#">Events</a>
+        <a href="#">Portraits</a>
+      </div>
+    </div>
+    <div class="dropdown"><a href="#">INFO</a>
+      <div class="dropdown-content">
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="dropdown"><a href="#">FILMS</a>
+      <div class="dropdown-content">
+        <a href="#">Short Films</a>
+        <a href="#">Documentaries</a>
+      </div>
+    </div>
+    <div class="dropdown"><a href="#">LEARN</a>
+      <div class="dropdown-content">
+        <a href="#">Workshops</a>
+        <a href="#">Tutorials</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+
+
+<section class="highness-faq-section">
+  <div class="faq-wrapper">
+    <div class="faq-content">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <button class="faq-question active">What makes Highness different?<span class="arrow">+</span></button>
+        <div class="faq-answer" style="max-height: 300px;">
+          <p>We blend fine art aesthetics with emotional storytelling to deliver elegant, timeless visuals that truly capture the spirit of your day.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Do you travel for destination weddings?<span class="arrow">+</span></button>
+        <div class="faq-answer">
+          <p>Absolutely. We’ve captured weddings across India and internationally. Wherever your story unfolds, we're ready to follow.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">How far in advance should we book?<span class="arrow">+</span></button>
+        <div class="faq-answer">
+          <p>We recommend booking 6–12 months in advance to secure your desired date, especially for peak wedding seasons.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">What’s your editing style?<span class="arrow">+</span></button>
+        <div class="faq-answer">
+          <p>Elegant, warm, and natural. We focus on true-to-life tones while elevating moments with subtle cinematic touches.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-image">
+      <img src="assets/cover-3.JPG" alt="Elegant FAQ Visual" />
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- footer -->
+
+<section class="footer-contact">
+  <hr />
+  <div class="footer-content">
+    <div class="footer-title">
+      <a href="contact.html">
+      <h1>GET IN TOUCH <span>&rarr;</span></h1></a>
+    </div>
+
+    <div class="footer-social">
+      <h3>Discover, Share, Connect</h3>
+      <div class="social-links">
+        <a href="https://www.instagram.com/highnessweddings?igsh=bWJmNTR3czZjZDkw"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:highnessguruvayur@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://m.facebook.com/HignessStudio/"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-address">
+      <p>Highness Studio,Maharaja Building,<br>South nada ,Guruvayur,Thrissur,<br>Kerala 680101</p>
+      <p><a href="mailto:contact@highness.com">highnessguruvayor@gmail.com </a></p>
+    </div>
+  </div>
+
+  <div class="reserved">All Rights Reserved &copy; 2025 Highness</div>
+</section>
+
+
+
+<a href="https://wa.me/919188253610?text=Hi%2C%20I'm%20interested%20in%20your%20photography%20services" 
+   target="_blank" 
+   class="whatsapp-float" 
+   title="Chat with us on WhatsApp">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Icon" />
+</a>
+
+
+
+
+<div class="custom-cursor" id="customCursor"></div>
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('mainNav');
+
+  menuToggle.addEventListener('click', () => {
+    nav.classList.toggle('active');
+    menuToggle.textContent = nav.classList.contains('active') ? '✖' : '☰';
+  });
+
+  document.querySelectorAll('.dropdown > a').forEach(link => {
+    link.addEventListener('click', e => {
+      if (window.innerWidth <= 768) {
+        e.preventDefault();
+        link.parentElement.classList.toggle('active');
+      }
+    });
+  });
+</script>
+
+<script>
+  const cursor = document.getElementById('customCursor');
+
+  document.addEventListener('mousemove', e => {
+    cursor.style.left = e.clientX + 'px';
+    cursor.style.top = e.clientY + 'px';
+  });
+
+  document.querySelectorAll('a, img, button, .down-arrow').forEach(el => {
+    el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+    el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+  });
+
+  window.addEventListener('scroll', () => {
+    const heroTitle = document.getElementById('heroTitle');
+    const triggerPoint = window.innerHeight / 1.3;
+    if (heroTitle.getBoundingClientRect().top < triggerPoint) {
+      heroTitle.classList.add('animate');
+    }
+  });
+  document.addEventListener('DOMContentLoaded', () => {
+  const magicSection = document.querySelector('.creating-magic');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        magicSection.classList.add('show');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  observer.observe(magicSection);
+});
+
+</script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.faq-question').forEach((btn, index) => {
+      btn.addEventListener('click', () => {
+        btn.classList.toggle('active');
+        const answer = btn.nextElementSibling;
+        if (btn.classList.contains('active')) {
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        } else {
+          answer.style.maxHeight = null;
+        }
+      });
+
+      // Open first one by default
+      if (index === 0) {
+        btn.classList.add('active');
+        const answer = btn.nextElementSibling;
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+</script>
+
+
+
+</body>
+</html>
